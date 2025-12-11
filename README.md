@@ -2,8 +2,7 @@
 
 This repository contains the full documentation and SOP for implementing a complete, auditable, and version-controlled workflow for SQL schema changes in an organization.
 
-This project demonstrates:
-- Enterprise-grade schema governance  
+This project demonstrates: 
 - Git-based SQL workflow  
 - Safe database deployment processes  
 - My contribution toward improving engineering maturity  
